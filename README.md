@@ -26,7 +26,13 @@ A beginner Python cybersecurity project that evaluates password strength based o
 ## Project Structure
 
 - password_checker.py – Main Python program.
-- screenshots/ – Screenshots showing project execution and testing.
+
+## Limitations
+My checker only counts character types and length, so it can be wrong in two cases:
+- A long passphrase like "mangotreebluewindowsky" scores Weak, even though length makes it hard to guess.
+- "Abcdefghijk1!" scores Strong, even though it is just an alphabet run and easy to guess.
+
+To judge these better, the checker would need to estimate how hard a password is to guess (for example, by detecting patterns and dictionary words) instead of just counting character types.
 
 ## What I Learned
 
